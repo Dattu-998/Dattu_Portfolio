@@ -1,0 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap');
+
+body { font-family: 'Inter', system_ui, sans-serif; }
+h1, h2, h3 { font-family: 'Space Grotesk', sans-serif; }
+html { scroll-behavior: smooth; }
+.group:hover { box-shadow: 0 25px 50px -12px rgb(34 211 238 / 0.15); }
