@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Puranam Datta Sai Pavan - B.Tech CSE | Data Scientist & ML Engineer | 87% Churn Prediction | 80% Real-time Emotion Detection">
-    <title>Puranam Datta Sai Pavan | Data Scientist &amp; ML Engineer</title>
+    <meta name="description" content="Puranam Datta Sai Pavan – Software Developer (Data & ML) at Hans IT. Python, FastAPI, RAG and end-to-end ML projects like TransactionGuard, ShadowCost AI and churn prediction.">
+    <title>Puranam Datta Sai Pavan | Software Developer (Data &amp; ML)</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="style.css">
@@ -12,36 +12,35 @@
 <body class="bg-slate-950 text-white overflow-x-hidden">
 
     <!-- NAVBAR -->
-    <nav class="bg-slate-950 border-b border-slate-800 sticky top-0 z-50">
+    <nav class="bg-slate-950/90 backdrop-blur border-b border-slate-800 sticky top-0 z-50">
         <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
-            <div class="flex items-center gap-3">
-                <div class="w-9 h-9 bg-gradient-to-br from-cyan-400 to-indigo-500 rounded-2xl flex items-center justify-center text-xl font-bold shadow-lg shadow-cyan-500/30">DSP</div>
-                <h1 class="text-2xl font-semibold tracking-tight">Datta Sai Pavan</h1>
-            </div>
+            <a href="#top" onclick="smoothScrollTo('top')" class="flex items-center gap-3">
+                <div class="w-9 h-9 bg-gradient-to-br from-cyan-400 to-indigo-500 rounded-2xl flex items-center justify-center text-sm font-bold shadow-lg shadow-cyan-500/30">DSP</div>
+                <span class="text-2xl font-semibold tracking-tight heading-font">Datta Sai Pavan</span>
+            </a>
 
-            <div class="hidden md:flex items-center gap-9 text-sm font-medium">
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium">
                 <a href="#about" onclick="smoothScrollTo('about')" class="hover:text-cyan-400 transition-colors">About</a>
                 <a href="#experience" onclick="smoothScrollTo('experience')" class="hover:text-cyan-400 transition-colors">Experience</a>
                 <a href="#projects" onclick="smoothScrollTo('projects')" class="hover:text-cyan-400 transition-colors">Projects</a>
                 <a href="#skills" onclick="smoothScrollTo('skills')" class="hover:text-cyan-400 transition-colors">Skills</a>
-                <a href="#education" onclick="smoothScrollTo('education')" class="hover:text-cyan-400 transition-colors">Education</a>
                 <a href="#certifications" onclick="smoothScrollTo('certifications')" class="hover:text-cyan-400 transition-colors">Certifications</a>
                 <a href="#contact" onclick="smoothScrollTo('contact')" class="hover:text-cyan-400 transition-colors">Contact</a>
             </div>
 
             <div class="hidden md:flex items-center gap-4">
-                <a href="#" onclick="downloadResume()" class="flex items-center gap-2 px-6 py-2.5 bg-white text-slate-950 hover:bg-cyan-400 hover:text-white font-semibold rounded-2xl transition-all text-sm">
+                <a href="Puranam_Datta_Sai_Pavan_Resume.pdf" download class="flex items-center gap-2 px-6 py-2.5 bg-white text-slate-950 hover:bg-cyan-400 hover:text-white font-semibold rounded-2xl transition-all text-sm">
                     <i class="fa-solid fa-download"></i><span>Resume</span>
                 </a>
-                <a href="https://linkedin.com/in/dattasaipavanpuranam" target="_blank" class="flex items-center justify-center w-10 h-10 border border-slate-700 hover:border-cyan-400 rounded-2xl transition-colors">
+                <a href="https://linkedin.com/in/dattasaipavanpuranam" target="_blank" rel="noopener" aria-label="LinkedIn" class="flex items-center justify-center w-10 h-10 border border-slate-700 hover:border-cyan-400 rounded-2xl transition-colors">
                     <i class="fa-brands fa-linkedin text-xl"></i>
                 </a>
-                <a href="https://github.com/Dattu-998" target="_blank" class="flex items-center justify-center w-10 h-10 border border-slate-700 hover:border-cyan-400 rounded-2xl transition-colors">
+                <a href="https://github.com/Dattu-998" target="_blank" rel="noopener" aria-label="GitHub" class="flex items-center justify-center w-10 h-10 border border-slate-700 hover:border-cyan-400 rounded-2xl transition-colors">
                     <i class="fa-brands fa-github text-xl"></i>
                 </a>
             </div>
 
-            <button onclick="toggleMobileMenu()" class="md:hidden w-11 h-11 flex items-center justify-center text-2xl">
+            <button onclick="toggleMobileMenu()" aria-label="Open menu" class="md:hidden w-11 h-11 flex items-center justify-center text-2xl">
                 <i id="hamburger-icon" class="fa-solid fa-bars"></i>
             </button>
         </div>
@@ -52,15 +51,13 @@
                 <a href="#experience" onclick="toggleMobileMenu();smoothScrollTo('experience')" class="hover:text-cyan-400">Experience</a>
                 <a href="#projects" onclick="toggleMobileMenu();smoothScrollTo('projects')" class="hover:text-cyan-400">Projects</a>
                 <a href="#skills" onclick="toggleMobileMenu();smoothScrollTo('skills')" class="hover:text-cyan-400">Skills</a>
-                <a href="#education" onclick="toggleMobileMenu();smoothScrollTo('education')" class="hover:text-cyan-400">Education</a>
                 <a href="#certifications" onclick="toggleMobileMenu();smoothScrollTo('certifications')" class="hover:text-cyan-400">Certifications</a>
                 <a href="#contact" onclick="toggleMobileMenu();smoothScrollTo('contact')" class="hover:text-cyan-400">Contact</a>
-                
                 <div class="flex gap-4 pt-4 border-t border-slate-700">
-                    <a href="#" onclick="downloadResume();toggleMobileMenu()" class="flex-1 flex items-center justify-center gap-2 bg-white text-slate-950 py-4 rounded-3xl font-semibold">
+                    <a href="Puranam_Datta_Sai_Pavan_Resume.pdf" download onclick="toggleMobileMenu()" class="flex-1 flex items-center justify-center gap-2 bg-white text-slate-950 py-4 rounded-3xl font-semibold">
                         <i class="fa-solid fa-download"></i> Resume
                     </a>
-                    <a href="https://linkedin.com/in/dattasaipavanpuranam" target="_blank" onclick="toggleMobileMenu()" class="flex-1 flex items-center justify-center gap-2 border border-slate-700 hover:border-cyan-400 py-4 rounded-3xl">
+                    <a href="https://linkedin.com/in/dattasaipavanpuranam" target="_blank" rel="noopener" onclick="toggleMobileMenu()" class="flex-1 flex items-center justify-center gap-2 border border-slate-700 hover:border-cyan-400 py-4 rounded-3xl">
                         <i class="fa-brands fa-linkedin"></i> LinkedIn
                     </a>
                 </div>
@@ -69,74 +66,71 @@
     </nav>
 
     <!-- HERO -->
-    <section class="min-h-screen flex items-center relative bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950">
-        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center pt-20">
+    <section id="top" class="min-h-[88vh] flex items-center relative bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center py-20 w-full">
             <div class="space-y-8">
-                <div class="inline-flex items-center gap-2 bg-slate-900 text-cyan-400 text-sm font-medium px-6 py-3 rounded-3xl border border-cyan-400/30">
+                <div class="inline-flex items-center gap-2 bg-slate-900 text-cyan-400 text-sm font-medium px-5 py-2.5 rounded-3xl border border-cyan-400/30">
                     <div class="w-2 h-2 bg-cyan-400 rounded-full animate-pulse"></div>
-                    OPEN TO FREELANCE / FULL-TIME ROLES
+                    OPEN TO DATA SCIENCE / ML ROLES
                 </div>
-                
-                <h1 class="text-6xl md:text-7xl font-bold leading-none tracking-tighter">Puranam Datta<br>Sai Pavan</h1>
-                
-                <div class="flex items-center gap-3 text-2xl text-cyan-400">
-                    <span class="bg-gradient-to-r from-cyan-400 to-indigo-400 bg-clip-text text-transparent">Data Scientist</span>
-                    <span class="text-slate-500">•</span>
-                    <span class="bg-gradient-to-r from-cyan-400 to-indigo-400 bg-clip-text text-transparent">ML Engineer</span>
+
+                <h1 class="text-5xl sm:text-6xl md:text-7xl font-bold leading-none tracking-tighter">Puranam Datta<br>Sai Pavan</h1>
+
+                <div class="flex flex-wrap items-center gap-3 text-xl sm:text-2xl">
+                    <span class="bg-gradient-to-r from-cyan-400 to-indigo-400 bg-clip-text text-transparent font-medium">Software Developer (Data &amp; ML)</span>
+                    <span class="text-slate-500">@</span>
+                    <span class="text-white">Hans IT</span>
                 </div>
-                
-                <p class="text-xl text-slate-400 max-w-lg">
-                    B.Tech CSE (CGPA 9.18) | Built production ML systems with 
-                    <span class="font-semibold text-white">87% churn prediction accuracy</span> and 
-                    <span class="font-semibold text-white">80% real-time emotion detection</span>. 
-                    Oracle Cloud Data Science Certified.
+
+                <p class="text-lg sm:text-xl text-slate-400 max-w-xl">
+                    I build Python/FastAPI data pipelines at work and I'm co-developing an on-premise RAG system.
+                    On the side I ship end-to-end ML projects with <span class="text-white font-medium">cost-based decision thresholds</span>,
+                    <span class="text-white font-medium">FastAPI serving</span> and <span class="text-white font-medium">drift monitoring</span>.
                 </p>
-                
+
                 <div class="flex flex-wrap gap-4">
-                    <a onclick="downloadResume()" class="px-8 py-4 bg-white hover:bg-cyan-400 hover:text-white text-slate-950 font-semibold rounded-3xl flex items-center gap-3 text-lg transition-all group">
-                        <i class="fa-solid fa-download group-active:rotate-12 transition-transform"></i>
-                        DOWNLOAD RESUME
+                    <a href="Puranam_Datta_Sai_Pavan_Resume.pdf" download class="px-7 py-4 bg-white hover:bg-cyan-400 hover:text-white text-slate-950 font-semibold rounded-3xl flex items-center gap-3 text-lg transition-all">
+                        <i class="fa-solid fa-download"></i> Download Resume
                     </a>
-                    <a href="#projects" onclick="smoothScrollTo('projects')" class="px-8 py-4 border-2 border-white/80 hover:border-cyan-400 font-semibold rounded-3xl flex items-center gap-3 text-lg transition-all">
-                        SEE MY PROJECTS <i class="fa-solid fa-arrow-right"></i>
+                    <a href="#projects" onclick="smoothScrollTo('projects')" class="px-7 py-4 border-2 border-white/80 hover:border-cyan-400 font-semibold rounded-3xl flex items-center gap-3 text-lg transition-all">
+                        See My Projects <i class="fa-solid fa-arrow-right"></i>
                     </a>
                 </div>
 
-                <div class="flex items-center gap-8 text-sm">
-                    <div>
-                        <div class="flex -space-x-4">
-                            <div class="w-8 h-8 bg-cyan-400 rounded-2xl flex items-center justify-center text-xs font-bold ring-2 ring-slate-950">87%</div>
-                            <div class="w-8 h-8 bg-indigo-400 rounded-2xl flex items-center justify-center text-xs font-bold ring-2 ring-slate-950">80%</div>
-                        </div>
-                        <p class="text-slate-400 mt-1">Model Accuracy</p>
+                <div class="grid grid-cols-3 gap-4 max-w-lg pt-2">
+                    <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4">
+                        <p class="text-2xl font-bold text-cyan-400 heading-font">0.80</p>
+                        <p class="text-xs text-slate-400 mt-1">PR-AUC on fraud scoring (from 0.51)</p>
                     </div>
-                    <div class="h-12 w-px bg-slate-700"></div>
-                    <div class="flex items-center gap-2">
-                        <i class="fa-solid fa-location-dot text-cyan-400"></i>
-                        <p>Tirupati, Andhra Pradesh</p>
+                    <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4">
+                        <p class="text-2xl font-bold text-indigo-400 heading-font">88.7%</p>
+                        <p class="text-xs text-slate-400 mt-1">Lower fraud cost with cost-based cut-offs</p>
                     </div>
-                    <div class="h-12 w-px bg-slate-700"></div>
-                    <a href="https://github.com/Dattu-998" target="_blank" class="flex items-center gap-1 hover:text-cyan-400">
-                        <i class="fa-brands fa-github"></i><span class="font-medium">8+ Repos</span>
-                    </a>
+                    <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4">
+                        <p class="text-2xl font-bold text-emerald-400 heading-font">9.18</p>
+                        <p class="text-xs text-slate-400 mt-1">B.Tech CSE CGPA, SVCE</p>
+                    </div>
                 </div>
             </div>
-            
+
             <div class="relative hidden md:flex justify-center">
-                <div class="relative w-80 h-80">
-                    <div class="absolute inset-0 bg-gradient-to-br from-cyan-400/20 to-indigo-500/20 rounded-[4rem] rotate-12 blur-3xl"></div>
-                    <div class="relative w-80 h-80 bg-slate-900 border border-cyan-400/30 rounded-3xl overflow-hidden flex items-center justify-center shadow-2xl">
-                        <div class="text-center">
-                            <div class="w-40 h-40 mx-auto bg-gradient-to-br from-cyan-400 to-indigo-500 rounded-3xl flex items-center justify-center text-7xl font-bold shadow-inner mb-6">DSP</div>
-                            <p class="text-slate-400 text-sm tracking-[3px] uppercase">Puranam Datta Sai Pavan</p>
-                            <p class="text-cyan-400 font-medium">B.Tech CSE • Expected 2026</p>
+                <div class="relative w-96">
+                    <div class="absolute inset-0 bg-gradient-to-br from-cyan-400/20 to-indigo-500/20 rounded-[4rem] rotate-6 blur-3xl"></div>
+                    <div class="relative bg-slate-900 border border-cyan-400/30 rounded-3xl shadow-2xl p-8 font-mono text-sm">
+                        <div class="flex gap-2 mb-6">
+                            <span class="w-3 h-3 rounded-full bg-red-400/80"></span>
+                            <span class="w-3 h-3 rounded-full bg-amber-400/80"></span>
+                            <span class="w-3 h-3 rounded-full bg-emerald-400/80"></span>
                         </div>
-                        <div class="absolute -top-3 -right-3 bg-slate-900 text-cyan-400 text-xs font-mono px-4 py-1 rounded-3xl border border-cyan-400/50 shadow-xl flex items-center gap-1">
-                            <i class="fa-solid fa-fire"></i> 87% ACCURACY
-                        </div>
-                        <div class="absolute -bottom-3 -left-3 bg-slate-900 text-indigo-400 text-xs font-mono px-4 py-1 rounded-3xl border border-indigo-400/50 shadow-xl flex items-center gap-1">
-                            <i class="fa-solid fa-robot"></i> LIVE ML
-                        </div>
+                        <p class="text-slate-500"># currently</p>
+                        <p><span class="text-indigo-400">role</span> = <span class="text-emerald-300">"Software Developer (Data &amp; ML)"</span></p>
+                        <p><span class="text-indigo-400">company</span> = <span class="text-emerald-300">"Hans IT Serv Pvt Ltd"</span></p>
+                        <p><span class="text-indigo-400">stack</span> = [<span class="text-emerald-300">"Python"</span>, <span class="text-emerald-300">"FastAPI"</span>,</p>
+                        <p class="pl-8"><span class="text-emerald-300">"Azure"</span>, <span class="text-emerald-300">"pgvector"</span>, <span class="text-emerald-300">"Ollama"</span>]</p>
+                        <p class="mt-4 text-slate-500"># looking for</p>
+                        <p><span class="text-indigo-400">next</span> = <span class="text-emerald-300">"Data Scientist / ML Engineer"</span></p>
+                        <p class="mt-4 text-slate-500"># based in</p>
+                        <p><span class="text-indigo-400">location</span> = <span class="text-emerald-300">"Tirupati, India"</span></p>
                     </div>
                 </div>
             </div>
@@ -145,28 +139,27 @@
 
     <!-- ABOUT -->
     <section id="about" class="max-w-7xl mx-auto px-6 py-24 border-t border-slate-800">
-        <div class="grid md:grid-cols-12 gap-16">
+        <div class="grid md:grid-cols-12 gap-12 md:gap-16">
             <div class="md:col-span-5">
-                <h2 class="text-5xl font-semibold tracking-tight mb-6">Hi, I'm Datta Sai Pavan 👋</h2>
+                <h2 class="text-4xl md:text-5xl font-semibold tracking-tight mb-6">Hi, I'm Datta Sai Pavan 👋</h2>
                 <p class="text-slate-400 text-lg leading-relaxed">
-                    Final-year B.Tech CSE student with a passion for building production-ready machine learning systems. 
-                    Specialized in predictive modeling, real-time computer vision, and end-to-end ML pipelines.
+                    CSE graduate from SVCE, Tirupati (CGPA 9.18), now working full-time as a Software Developer on the Data &amp; ML side at Hans IT.
                 </p>
-                <div class="mt-10 flex items-center gap-4 text-sm uppercase font-medium">
-                    <div class="flex items-center gap-2"><i class="fa-solid fa-check text-cyan-400"></i> Oracle Cloud Certified</div>
-                    <div class="flex items-center gap-2"><i class="fa-solid fa-check text-cyan-400"></i> Deployed 3+ Live ML Apps</div>
-                    <div class="flex items-center gap-2"><i class="fa-solid fa-check text-cyan-400"></i> 10,000+ Records Processed</div>
+                <div class="mt-8 flex flex-wrap gap-3 text-xs uppercase font-medium">
+                    <span class="flex items-center gap-2 bg-slate-900 border border-slate-800 px-4 py-2 rounded-2xl"><i class="fa-solid fa-check text-cyan-400"></i> Oracle OCI Data Science Pro</span>
+                    <span class="flex items-center gap-2 bg-slate-900 border border-slate-800 px-4 py-2 rounded-2xl"><i class="fa-solid fa-check text-cyan-400"></i> Salesforce AI Associate</span>
+                    <span class="flex items-center gap-2 bg-slate-900 border border-slate-800 px-4 py-2 rounded-2xl"><i class="fa-solid fa-check text-cyan-400"></i> 3 live ML / AI apps</span>
                 </div>
             </div>
-            <div class="md:col-span-7 text-slate-400 leading-relaxed text-lg">
-                <p class="mb-6">
-                    Currently seeking <span class="text-white font-medium">Data Scientist</span> or 
-                    <span class="text-white font-medium">Machine Learning Engineer</span> roles where I can contribute 
-                    to impactful AI products.
+            <div class="md:col-span-7 text-slate-400 leading-relaxed text-lg space-y-6">
+                <p>
+                    At work I turn messy client data into something reliable: a FastAPI service on Azure that maps CSV exports to structured JSON and fills financial forms from a config file, plus an on-premise RAG system for 500–600 page RFP documents that never calls an external API.
                 </p>
                 <p>
-                    Passionate about clean code, reproducible research, and shipping delightful user experiences. 
-                    Proficient in the full ML lifecycle — from data exploration to model deployment with Streamlit &amp; Flask.
+                    Outside work I build ML projects the way I'd want them in production: calibrated models, decision thresholds set from real costs instead of a default 0.5, reason codes for every prediction, and drift checks once it's live.
+                </p>
+                <p>
+                    I'm looking for <span class="text-white font-medium">Data Scientist</span> or <span class="text-white font-medium">Machine Learning Engineer</span> roles where I can own a model from the raw data to the API.
                 </p>
             </div>
         </div>
@@ -175,50 +168,68 @@
     <!-- EXPERIENCE -->
     <section id="experience" class="bg-slate-900 py-24">
         <div class="max-w-7xl mx-auto px-6">
-            <h2 class="text-5xl font-semibold tracking-tighter mb-16 text-center">Professional Experience</h2>
-            
-            <div class="space-y-16">
-                <!-- Exp 1 -->
-                <div class="grid md:grid-cols-12 gap-8 items-start">
+            <h2 class="text-4xl md:text-5xl font-semibold tracking-tighter mb-16 text-center">Experience</h2>
+
+            <div class="space-y-14">
+                <!-- Hans IT -->
+                <div class="grid md:grid-cols-12 gap-6 md:gap-8 items-start">
                     <div class="md:col-span-3">
-                        <div class="text-cyan-400 font-mono text-sm">May 2025 – Aug 2025</div>
-                        <h3 class="text-2xl font-semibold mt-1">Business Development Executive</h3>
-                        <p class="text-slate-400">cheQin.ai • Tirupati, AP</p>
+                        <div class="text-cyan-400 font-mono text-sm">May 2026 – Present</div>
+                        <h3 class="text-2xl font-semibold mt-1">Software Developer (Data &amp; ML)</h3>
+                        <p class="text-slate-400">Hans IT Serv Pvt Ltd • Full-time</p>
                     </div>
                     <div class="md:col-span-9">
                         <ul class="space-y-4 text-slate-300">
-                            <li class="flex gap-3"><i class="fa-solid fa-circle-check text-cyan-400 mt-1 flex-shrink-0"></i>Produced 50+ AI-generated promotional articles and market research reports using ChatGPT, Claude &amp; Midjourney — reducing content creation time by ~60%.</li>
-                            <li class="flex gap-3"><i class="fa-solid fa-circle-check text-cyan-400 mt-1 flex-shrink-0"></i>Conducted data-driven customer segmentation analysis in Excel &amp; Python, identifying 3 high-potential market verticals and boosting lead conversion potential.</li>
+                            <li class="flex gap-3"><i class="fa-solid fa-circle-check text-cyan-400 mt-1 flex-shrink-0"></i>Built the Python/FastAPI service on Azure that turns client CSV exports into structured JSON and fills financial account forms automatically, driven by a mapping file instead of hardcoded fields.</li>
+                            <li class="flex gap-3"><i class="fa-solid fa-circle-check text-cyan-400 mt-1 flex-shrink-0"></i>Onboarded 5 additional form templates purely through JSON configuration, with zero code changes and no regressions across existing production forms.</li>
+                            <li class="flex gap-3"><i class="fa-solid fa-circle-check text-cyan-400 mt-1 flex-shrink-0"></i>Debugged a hardcoded employment-status value and mismatched nested JSON paths that were corrupting form outputs, and fixed checkbox and PDF widget rendering bugs in newer Acrobat versions.</li>
+                            <li class="flex gap-3"><i class="fa-solid fa-circle-check text-cyan-400 mt-1 flex-shrink-0"></i>Co-developing an on-premise RAG system (5-person team) for 500–600 page RFPs with zero external API calls, using Ollama, PostgreSQL + pgvector, FastAPI and Docker.</li>
                         </ul>
                     </div>
                 </div>
 
-                <!-- Exp 2 -->
-                <div class="grid md:grid-cols-12 gap-8 items-start">
+                <!-- SmartBridge Tableau -->
+                <div class="grid md:grid-cols-12 gap-6 md:gap-8 items-start">
+                    <div class="md:col-span-3">
+                        <div class="text-cyan-400 font-mono text-sm">Oct 2025 – Mar 2026</div>
+                        <h3 class="text-2xl font-semibold mt-1">Data Visualization Intern – Tableau</h3>
+                        <p class="text-slate-400">SmartBridge • Virtual</p>
+                    </div>
+                    <div class="md:col-span-9">
+                        <ul class="space-y-4 text-slate-300">
+                            <li class="flex gap-3"><i class="fa-solid fa-circle-check text-cyan-400 mt-1 flex-shrink-0"></i>Built a Tableau + Flask web app analysing 2,500+ records from 40+ US toy manufacturers (2005–2016).</li>
+                            <li class="flex gap-3"><i class="fa-solid fa-circle-check text-cyan-400 mt-1 flex-shrink-0"></i>Delivered 10+ interactive visualizations, including geographic density maps and year-over-year growth trends.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- SmartBridge Power BI -->
+                <div class="grid md:grid-cols-12 gap-6 md:gap-8 items-start">
                     <div class="md:col-span-3">
                         <div class="text-cyan-400 font-mono text-sm">Sep 2025 – Oct 2025</div>
                         <h3 class="text-2xl font-semibold mt-1">Data Visualization Intern – Power BI</h3>
-                        <p class="text-slate-400">SmartBridge • Tirupati, AP</p>
+                        <p class="text-slate-400">SmartBridge • Virtual</p>
                     </div>
                     <div class="md:col-span-9">
                         <ul class="space-y-4 text-slate-300">
                             <li class="flex gap-3"><i class="fa-solid fa-circle-check text-cyan-400 mt-1 flex-shrink-0"></i>Built 5+ interactive Power BI dashboards from 30 years of global energy data (1990–2020) across 214 countries and 6 datasets.</li>
-                            <li class="flex gap-3"><i class="fa-solid fa-circle-check text-cyan-400 mt-1 flex-shrink-0"></i>Designed automated ETL pipelines in Power Query, reducing manual data preparation time by ~40%.</li>
+                            <li class="flex gap-3"><i class="fa-solid fa-circle-check text-cyan-400 mt-1 flex-shrink-0"></i>Set up Power Query ETL steps for automated cleaning, cutting manual data preparation time by about 40%.</li>
                         </ul>
                     </div>
                 </div>
 
-                <!-- Exp 3 -->
-                <div class="grid md:grid-cols-12 gap-8 items-start">
+                <!-- cheQin -->
+                <div class="grid md:grid-cols-12 gap-6 md:gap-8 items-start">
                     <div class="md:col-span-3">
-                        <div class="text-cyan-400 font-mono text-sm">Oct 2025 – Mar 2026</div>
-                        <h3 class="text-2xl font-semibold mt-1">Data Visualization Intern – Tableau</h3>
-                        <p class="text-slate-400">SmartBridge • Tirupati, AP</p>
+                        <div class="text-cyan-400 font-mono text-sm">May 2025 – Aug 2025</div>
+                        <h3 class="text-2xl font-semibold mt-1">Business Development Manager</h3>
+                        <p class="text-slate-400">cheQin (Glegoo Innovations Pvt Ltd) • Tirupati</p>
                     </div>
                     <div class="md:col-span-9">
                         <ul class="space-y-4 text-slate-300">
-                            <li class="flex gap-3"><i class="fa-solid fa-circle-check text-cyan-400 mt-1 flex-shrink-0"></i>Engineered a full-stack Tableau + Flask web application analyzing 2,500+ records from 40+ US toy manufacturers (2005–2016).</li>
-                            <li class="flex gap-3"><i class="fa-solid fa-circle-check text-cyan-400 mt-1 flex-shrink-0"></i>Delivered 10+ interactive visualizations including geographic density maps and YoY growth trends.</li>
+                            <li class="flex gap-3"><i class="fa-solid fa-circle-check text-cyan-400 mt-1 flex-shrink-0"></i>Produced 50+ promotional articles and market research reports with AI tools, cutting content creation time by about 60%.</li>
+                            <li class="flex gap-3"><i class="fa-solid fa-circle-check text-cyan-400 mt-1 flex-shrink-0"></i>Ran customer segmentation in Excel and Python that identified 3 high-potential market verticals for outreach.</li>
+                            <li class="flex gap-3"><i class="fa-solid fa-circle-check text-cyan-400 mt-1 flex-shrink-0"></i>Ran product demos for prospective clients and supported onboarding of new accounts.</li>
                         </ul>
                     </div>
                 </div>
@@ -228,57 +239,100 @@
 
     <!-- PROJECTS -->
     <section id="projects" class="max-w-7xl mx-auto px-6 py-24">
-        <div class="flex justify-between items-end mb-12">
+        <div class="flex flex-col md:flex-row md:justify-between md:items-end gap-4 mb-12">
             <div>
-                <h2 class="text-5xl font-semibold tracking-tighter">Featured Projects</h2>
-                <p class="text-slate-400 mt-2">Production-grade ML systems I've built from scratch</p>
+                <h2 class="text-4xl md:text-5xl font-semibold tracking-tighter">Featured Projects</h2>
+                <p class="text-slate-400 mt-2">End-to-end ML and AI systems, from raw data to a deployed app</p>
             </div>
-            <a href="https://github.com/Dattu-998" target="_blank" class="hidden md:flex items-center gap-2 text-cyan-400 hover:text-white font-medium">VIEW ALL ON GITHUB <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="https://github.com/Dattu-998" target="_blank" rel="noopener" class="flex items-center gap-2 text-cyan-400 hover:text-white font-medium">VIEW ALL ON GITHUB <i class="fa-solid fa-arrow-right"></i></a>
         </div>
-        
-        <div class="grid md:grid-cols-3 gap-8">
-            <!-- Project 1 -->
-            <div class="bg-slate-900 border border-slate-700 hover:border-cyan-400/50 rounded-3xl overflow-hidden transition-all group">
+
+        <div class="grid md:grid-cols-2 gap-8">
+            <!-- TransactionGuard -->
+            <div class="bg-slate-900 border border-slate-700 hover:border-cyan-400/50 rounded-3xl overflow-hidden transition-all group md:col-span-2">
                 <div class="h-2 bg-gradient-to-r from-cyan-400 to-indigo-500"></div>
-                <div class="p-8">
-                    <div class="flex justify-between items-start mb-6">
-                        <div class="text-sm font-medium text-cyan-400">FINAL YEAR PROJECT</div>
-                        <div class="flex gap-2"><span class="px-3 py-1 bg-slate-800 text-xs rounded-2xl">PyTorch</span><span class="px-3 py-1 bg-slate-800 text-xs rounded-2xl">TensorFlow</span></div>
+                <div class="p-8 md:p-10 grid md:grid-cols-5 gap-8">
+                    <div class="md:col-span-3">
+                        <div class="text-sm font-medium text-cyan-400 mb-3">FLAGSHIP PROJECT • 2026</div>
+                        <h3 class="text-3xl font-semibold mb-4 group-hover:text-cyan-400 transition-colors">TransactionGuard – Fraud Scoring Platform</h3>
+                        <ul class="space-y-3 text-slate-300 mb-6">
+                            <li class="flex gap-3"><i class="fa-solid fa-angle-right text-cyan-400 mt-1.5 flex-shrink-0"></i>Trained three fraud models on a synthetic credit-card benchmark; the calibrated LightGBM model caught 94.4% of fraud cases (97.5% of fraud value) on a 42.7K-transaction test set.</li>
+                            <li class="flex gap-3"><i class="fa-solid fa-angle-right text-cyan-400 mt-1.5 flex-shrink-0"></i>Set review and auto-block cut-offs from a cost matrix ($1,000 per missed fraud vs $10 per false alarm) instead of a default 0.5.</li>
+                            <li class="flex gap-3"><i class="fa-solid fa-angle-right text-cyan-400 mt-1.5 flex-shrink-0"></i>FastAPI scoring (single, batch, file) with reason codes, PSI/KS drift checks, a React dashboard and GitHub Actions CI.</li>
+                        </ul>
+                        <div class="flex flex-wrap gap-2 mb-8">
+                            <span class="px-3 py-1 bg-slate-800 text-xs rounded-2xl">Python</span><span class="px-3 py-1 bg-slate-800 text-xs rounded-2xl">LightGBM</span><span class="px-3 py-1 bg-slate-800 text-xs rounded-2xl">scikit-learn</span><span class="px-3 py-1 bg-slate-800 text-xs rounded-2xl">FastAPI</span><span class="px-3 py-1 bg-slate-800 text-xs rounded-2xl">React</span><span class="px-3 py-1 bg-slate-800 text-xs rounded-2xl">Docker</span>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-4">
+                            <a href="https://github.com/Dattu-998/TransactionGuard_" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-medium text-cyan-400 hover:underline"><i class="fa-brands fa-github"></i> View Repository</a>
+                            <a href="https://transactionguard-frontend-neon.vercel.app" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-xs font-mono bg-emerald-400 hover:bg-emerald-500 text-slate-950 px-5 py-2 rounded-2xl transition-all font-semibold"><i class="fa-solid fa-rocket"></i> LIVE DEMO</a>
+                        </div>
                     </div>
-                    <h3 class="text-2xl font-semibold mb-3 group-hover:text-cyan-400 transition-colors">Real-Time Facial Emotion Detection</h3>
-                    <p class="text-slate-400 line-clamp-3 mb-8">Built a production-ready emotion classifier using ResNet-50 &amp; EfficientNet-B3 on RAF-DB (~30k images). Achieved 80% accuracy on live video feeds.</p>
-                    <a href="https://github.com/Dattu-998/Facial-Emotion-Detection" target="_blank" class="inline-flex items-center gap-2 text-sm font-medium text-cyan-400 hover:underline"><i class="fa-brands fa-github"></i> View Repository</a>
+                    <div class="md:col-span-2 grid grid-cols-2 gap-4 content-start">
+                        <div class="bg-slate-800/60 rounded-2xl p-5"><p class="text-3xl font-bold text-cyan-400 heading-font">0.80</p><p class="text-xs text-slate-400 mt-1">PR-AUC (baseline 0.51)</p></div>
+                        <div class="bg-slate-800/60 rounded-2xl p-5"><p class="text-3xl font-bold text-indigo-400 heading-font">94.4%</p><p class="text-xs text-slate-400 mt-1">Fraud cases caught</p></div>
+                        <div class="bg-slate-800/60 rounded-2xl p-5"><p class="text-3xl font-bold text-emerald-400 heading-font">88.7%</p><p class="text-xs text-slate-400 mt-1">Drop in total fraud cost</p></div>
+                        <div class="bg-slate-800/60 rounded-2xl p-5"><p class="text-3xl font-bold text-amber-400 heading-font">1.3%</p><p class="text-xs text-slate-400 mt-1">Sent to manual review</p></div>
+                    </div>
                 </div>
             </div>
 
-            <!-- Project 2 -->
+            <!-- ShadowCost AI -->
             <div class="bg-slate-900 border border-slate-700 hover:border-cyan-400/50 rounded-3xl overflow-hidden transition-all group">
-                <div class="h-2 bg-gradient-to-r from-cyan-400 to-indigo-500"></div>
+                <div class="h-2 bg-gradient-to-r from-indigo-500 to-fuchsia-500"></div>
                 <div class="p-8">
-                    <div class="flex justify-between items-start mb-6">
-                        <div class="text-sm font-medium text-cyan-400">PERSONAL PROJECT</div>
-                        <div class="flex gap-2"><span class="px-3 py-1 bg-slate-800 text-xs rounded-2xl">Scikit-learn</span><span class="px-3 py-1 bg-slate-800 text-xs rounded-2xl">Streamlit</span></div>
+                    <div class="flex justify-between items-start mb-6 gap-4">
+                        <div class="text-sm font-medium text-cyan-400">AI AGENTS • LIVE</div>
+                        <div class="flex flex-wrap justify-end gap-2"><span class="px-3 py-1 bg-slate-800 text-xs rounded-2xl">Python</span><span class="px-3 py-1 bg-slate-800 text-xs rounded-2xl">LLMs</span><span class="px-3 py-1 bg-slate-800 text-xs rounded-2xl">AI Agents</span></div>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-3 group-hover:text-cyan-400 transition-colors">ShadowCost AI – Workflow Discovery &amp; AI Agents</h3>
+                    <p class="text-slate-400 mb-8">Maps the repetitive manual work inside a small company and generates AI agents to take it over. Agents first run in shadow mode, logging what they would do next to the real staff workflow, so owners can check accuracy before switching on autonomous execution.</p>
+                    <a href="https://github.com/Dattu-998/ShadowCost-AI" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-medium text-cyan-400 hover:underline"><i class="fa-brands fa-github"></i> View Repository</a>
+                </div>
+            </div>
+
+            <!-- Churn -->
+            <div class="bg-slate-900 border border-slate-700 hover:border-cyan-400/50 rounded-3xl overflow-hidden transition-all group">
+                <div class="h-2 bg-gradient-to-r from-cyan-400 to-emerald-400"></div>
+                <div class="p-8">
+                    <div class="flex justify-between items-start mb-6 gap-4">
+                        <div class="text-sm font-medium text-cyan-400">PREDICTIVE ML • LIVE</div>
+                        <div class="flex flex-wrap justify-end gap-2"><span class="px-3 py-1 bg-slate-800 text-xs rounded-2xl">XGBoost</span><span class="px-3 py-1 bg-slate-800 text-xs rounded-2xl">SHAP</span><span class="px-3 py-1 bg-slate-800 text-xs rounded-2xl">Streamlit</span></div>
                     </div>
                     <h3 class="text-2xl font-semibold mb-3 group-hover:text-cyan-400 transition-colors">Customer Churn Prediction – OTT Platform</h3>
-                    <p class="text-slate-400 line-clamp-3 mb-8">Developed an ML model with 87% accuracy &amp; 0.84 F1-score on 10,432 records. Full EDA + live interactive Streamlit dashboard.</p>
-                    <div class="flex items-center justify-between">
-                        <a href="https://github.com/Dattu-998/Customer-Churn-Prediction-OTT" target="_blank" class="inline-flex items-center gap-2 text-sm font-medium text-cyan-400 hover:underline"><i class="fa-brands fa-github"></i> View Repository</a>
-                        <a href="https://customer-churn-ott-bvzhtgl794w3ed9ptccypn.streamlit.app/" target="_blank" class="inline-flex items-center gap-2 text-xs font-mono bg-emerald-400 hover:bg-emerald-500 text-slate-950 px-5 py-2 rounded-2xl transition-all font-semibold"><i class="fa-solid fa-rocket"></i> LIVE DEMO</a>
+                    <p class="text-slate-400 mb-8">Explored 10,432 OTT subscriber records and trained an XGBoost churn model that reached 87% accuracy and 0.84 F1. The live Streamlit app scores any subscriber and uses SHAP to show what is pushing them to cancel.</p>
+                    <div class="flex flex-wrap items-center gap-4">
+                        <a href="https://github.com/Dattu-998/Customer-Churn-Prediction-OTT" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-medium text-cyan-400 hover:underline"><i class="fa-brands fa-github"></i> View Repository</a>
+                        <a href="https://customer-churn-ott-bvzhtgl794w3ed9ptccypn.streamlit.app/" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-xs font-mono bg-emerald-400 hover:bg-emerald-500 text-slate-950 px-5 py-2 rounded-2xl transition-all font-semibold"><i class="fa-solid fa-rocket"></i> LIVE DEMO</a>
                     </div>
                 </div>
             </div>
 
-            <!-- Project 3 -->
+            <!-- Emotion -->
             <div class="bg-slate-900 border border-slate-700 hover:border-cyan-400/50 rounded-3xl overflow-hidden transition-all group">
-                <div class="h-2 bg-gradient-to-r from-cyan-400 to-indigo-500"></div>
+                <div class="h-2 bg-gradient-to-r from-amber-400 to-orange-500"></div>
                 <div class="p-8">
-                    <div class="flex justify-between items-start mb-6">
-                        <div class="text-sm font-medium text-cyan-400">CAPSTONE PROJECT</div>
-                        <div class="flex gap-2"><span class="px-3 py-1 bg-slate-800 text-xs rounded-2xl">Power BI</span><span class="px-3 py-1 bg-slate-800 text-xs rounded-2xl">DAX</span></div>
+                    <div class="flex justify-between items-start mb-6 gap-4">
+                        <div class="text-sm font-medium text-cyan-400">COMPUTER VISION • FINAL YEAR</div>
+                        <div class="flex flex-wrap justify-end gap-2"><span class="px-3 py-1 bg-slate-800 text-xs rounded-2xl">PyTorch</span><span class="px-3 py-1 bg-slate-800 text-xs rounded-2xl">OpenCV</span></div>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-3 group-hover:text-cyan-400 transition-colors">Real-Time Facial Emotion Detection</h3>
+                    <p class="text-slate-400 mb-8">Emotion classifier on RAF-DB (~30K images, 7 classes) using ResNet-50 and EfficientNet-B3 with transfer learning and augmentation, reaching 82.53% test accuracy and running on live video.</p>
+                    <a href="https://github.com/Dattu-998/Facial-Emotion-Detection" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-medium text-cyan-400 hover:underline"><i class="fa-brands fa-github"></i> View Repository</a>
+                </div>
+            </div>
+
+            <!-- Energy -->
+            <div class="bg-slate-900 border border-slate-700 hover:border-cyan-400/50 rounded-3xl overflow-hidden transition-all group">
+                <div class="h-2 bg-gradient-to-r from-emerald-400 to-cyan-400"></div>
+                <div class="p-8">
+                    <div class="flex justify-between items-start mb-6 gap-4">
+                        <div class="text-sm font-medium text-cyan-400">ANALYTICS • CAPSTONE</div>
+                        <div class="flex flex-wrap justify-end gap-2"><span class="px-3 py-1 bg-slate-800 text-xs rounded-2xl">Power BI</span><span class="px-3 py-1 bg-slate-800 text-xs rounded-2xl">DAX</span></div>
                     </div>
                     <h3 class="text-2xl font-semibold mb-3 group-hover:text-cyan-400 transition-colors">Global Energy Trends Analysis</h3>
-                    <p class="text-slate-400 line-clamp-3 mb-8">Interactive Power BI report analyzing 30 years of energy data across 214 countries and 6 datasets.</p>
-                    <a href="https://github.com/Dattu-998/Global-Energy-Trends-Analysis" target="_blank" class="inline-flex items-center gap-2 text-sm font-medium text-cyan-400 hover:underline"><i class="fa-brands fa-github"></i> View Repository</a>
+                    <p class="text-slate-400 mb-8">Interactive Power BI report on 30 years of energy data across 214 countries and 6 datasets, surfacing renewable adoption trends and regional energy-mix shifts.</p>
+                    <a href="https://github.com/Dattu-998/Global-Energy-Trends-Analysis" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-medium text-cyan-400 hover:underline"><i class="fa-brands fa-github"></i> View Repository</a>
                 </div>
             </div>
         </div>
@@ -287,92 +341,110 @@
     <!-- SKILLS -->
     <section id="skills" class="bg-slate-900 py-24">
         <div class="max-w-7xl mx-auto px-6">
-            <h2 class="text-5xl font-semibold tracking-tighter text-center mb-16">Technical Toolkit</h2>
-            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
-                <div class="bg-slate-800 rounded-3xl p-6 text-center hover:scale-105 transition-transform"><i class="fa-brands fa-python text-5xl text-yellow-400 mb-4"></i><p class="font-semibold">Python</p></div>
-                <div class="bg-slate-800 rounded-3xl p-6 text-center hover:scale-105 transition-transform"><i class="fa-solid fa-database text-5xl text-blue-400 mb-4"></i><p class="font-semibold">SQL</p></div>
-                <div class="bg-slate-800 rounded-3xl p-6 text-center hover:scale-105 transition-transform"><div class="text-5xl mb-4 font-bold text-orange-400">PyTorch</div><p class="font-semibold">PyTorch</p></div>
-                <div class="bg-slate-800 rounded-3xl p-6 text-center hover:scale-105 transition-transform"><div class="text-5xl mb-4 font-bold text-orange-500">TF</div><p class="font-semibold">TensorFlow • Keras</p></div>
-                <div class="bg-slate-800 rounded-3xl p-6 text-center hover:scale-105 transition-transform"><i class="fa-solid fa-chart-simple text-5xl text-emerald-400 mb-4"></i><p class="font-semibold">Scikit-learn • Pandas • NumPy</p></div>
-                <div class="bg-slate-800 rounded-3xl p-6 text-center hover:scale-105 transition-transform"><i class="fa-solid fa-laptop-code text-5xl text-purple-400 mb-4"></i><p class="font-semibold">Streamlit • Flask • Power BI • Tableau</p></div>
+            <h2 class="text-4xl md:text-5xl font-semibold tracking-tighter text-center mb-16">Technical Toolkit</h2>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-slate-800 rounded-3xl p-7">
+                    <i class="fa-solid fa-brain text-3xl text-cyan-400 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-4">Machine Learning</h3>
+                    <div class="flex flex-wrap gap-2 text-sm">
+                        <span class="px-3 py-1 bg-slate-900 rounded-xl">Python</span><span class="px-3 py-1 bg-slate-900 rounded-xl">SQL</span><span class="px-3 py-1 bg-slate-900 rounded-xl">Pandas</span><span class="px-3 py-1 bg-slate-900 rounded-xl">NumPy</span><span class="px-3 py-1 bg-slate-900 rounded-xl">scikit-learn</span><span class="px-3 py-1 bg-slate-900 rounded-xl">XGBoost</span><span class="px-3 py-1 bg-slate-900 rounded-xl">LightGBM</span><span class="px-3 py-1 bg-slate-900 rounded-xl">SHAP</span><span class="px-3 py-1 bg-slate-900 rounded-xl">PyTorch</span>
+                    </div>
+                </div>
+                <div class="bg-slate-800 rounded-3xl p-7">
+                    <i class="fa-solid fa-server text-3xl text-indigo-400 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-4">Backend &amp; MLOps</h3>
+                    <div class="flex flex-wrap gap-2 text-sm">
+                        <span class="px-3 py-1 bg-slate-900 rounded-xl">FastAPI</span><span class="px-3 py-1 bg-slate-900 rounded-xl">Docker</span><span class="px-3 py-1 bg-slate-900 rounded-xl">MLflow</span><span class="px-3 py-1 bg-slate-900 rounded-xl">pytest</span><span class="px-3 py-1 bg-slate-900 rounded-xl">GitHub Actions</span><span class="px-3 py-1 bg-slate-900 rounded-xl">Git</span><span class="px-3 py-1 bg-slate-900 rounded-xl">Streamlit</span><span class="px-3 py-1 bg-slate-900 rounded-xl">React</span><span class="px-3 py-1 bg-slate-900 rounded-xl">TypeScript</span>
+                    </div>
+                </div>
+                <div class="bg-slate-800 rounded-3xl p-7">
+                    <i class="fa-solid fa-wand-magic-sparkles text-3xl text-fuchsia-400 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-4">GenAI &amp; Data</h3>
+                    <div class="flex flex-wrap gap-2 text-sm">
+                        <span class="px-3 py-1 bg-slate-900 rounded-xl">RAG</span><span class="px-3 py-1 bg-slate-900 rounded-xl">LangChain</span><span class="px-3 py-1 bg-slate-900 rounded-xl">Ollama</span><span class="px-3 py-1 bg-slate-900 rounded-xl">PostgreSQL</span><span class="px-3 py-1 bg-slate-900 rounded-xl">pgvector</span>
+                    </div>
+                </div>
+                <div class="bg-slate-800 rounded-3xl p-7">
+                    <i class="fa-solid fa-cloud text-3xl text-emerald-400 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-4">Cloud &amp; BI</h3>
+                    <div class="flex flex-wrap gap-2 text-sm">
+                        <span class="px-3 py-1 bg-slate-900 rounded-xl">Microsoft Azure</span><span class="px-3 py-1 bg-slate-900 rounded-xl">Oracle Cloud (OCI)</span><span class="px-3 py-1 bg-slate-900 rounded-xl">Power BI</span><span class="px-3 py-1 bg-slate-900 rounded-xl">Tableau</span>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- EDUCATION + CERTIFICATIONS -->
     <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 py-24">
-        <section id="education" class="bg-slate-900 rounded-3xl p-10">
-            <h2 class="text-4xl font-semibold mb-8 flex items-center gap-4"><i class="fa-solid fa-graduation-cap text-cyan-400"></i>Education</h2>
-            <div class="border-l-2 border-cyan-400 pl-8">
+        <section id="education" class="bg-slate-900 rounded-3xl p-8 md:p-10">
+            <h2 class="text-3xl md:text-4xl font-semibold mb-8 flex items-center gap-4"><i class="fa-solid fa-graduation-cap text-cyan-400"></i>Education</h2>
+            <div class="border-l-2 border-cyan-400 pl-6 md:pl-8">
                 <div class="text-cyan-400 font-medium">B.Tech in Computer Science &amp; Engineering</div>
-                <div class="flex justify-between mt-2"><p class="text-2xl font-semibold">Sri Venkateswara College of Engineering (SVCE)</p><p class="font-mono text-sm text-slate-400">Jun 2022 – Jun 2026</p></div>
-                <p class="text-slate-400 mt-1">Tirupati, Andhra Pradesh • CGPA: <span class="text-white font-bold">9.18 / 10.0</span></p>
+                <p class="text-2xl font-semibold mt-2">Sri Venkateswara College of Engineering (SVCE)</p>
+                <p class="font-mono text-sm text-slate-400 mt-2">2022 – 2026 • Graduated</p>
+                <p class="text-slate-400 mt-1">Tirupati, Andhra Pradesh • CGPA: <span class="text-white font-bold">9.18 / 10</span></p>
             </div>
+
+            <h3 class="text-2xl font-semibold mt-12 mb-4 flex items-center gap-3"><i class="fa-solid fa-people-group text-indigo-400"></i>Leadership</h3>
+            <ul class="space-y-3 text-slate-300">
+                <li class="flex gap-3"><i class="fa-solid fa-circle-check text-indigo-400 mt-1 flex-shrink-0"></i><span><span class="text-white font-medium">Joint Secretary, CSE Department, SVCE</span> – organised departmental events and technical workshops.</span></li>
+                <li class="flex gap-3"><i class="fa-solid fa-circle-check text-indigo-400 mt-1 flex-shrink-0"></i><span><span class="text-white font-medium">Class Representative, B.Tech CSE</span> – the link between 100+ students and faculty on schedules, announcements and class issues.</span></li>
+            </ul>
         </section>
 
-        <section id="certifications" class="bg-slate-900 rounded-3xl p-10">
-            <h2 class="text-4xl font-semibold mb-8 flex items-center gap-4"><i class="fa-solid fa-certificate text-amber-400"></i>Certifications</h2>
-            <div class="space-y-6">
-                <div class="flex gap-4"><i class="fa-solid fa-certificate text-3xl text-amber-400 flex-shrink-0 mt-1"></i><div><p class="font-semibold">Oracle Cloud Infrastructure 2025 Certified Data Science Professional</p><p class="text-sm text-slate-400">Oracle University • Sep 2025</p></div></div>
-                <div class="flex gap-4"><i class="fa-solid fa-certificate text-3xl text-amber-400 flex-shrink-0 mt-1"></i><div><p class="font-semibold">IBM Deep Learning with PyTorch, Keras and TensorFlow Professional Certificate</p><p class="text-sm text-slate-400">Coursera • 2025</p></div></div>
-                <div class="flex gap-4"><i class="fa-solid fa-certificate text-3xl text-amber-400 flex-shrink-0 mt-1"></i><div><p class="font-semibold">Salesforce Certified AI Associate</p><p class="text-sm text-slate-400">Trailhead • Apr 2025</p></div></div>
-                <div class="flex gap-4"><i class="fa-solid fa-certificate text-3xl text-amber-400 flex-shrink-0 mt-1"></i><div><p class="font-semibold">SQL (Advanced) • HackerRank</p><p class="text-sm text-slate-400">Mar 2025</p></div></div>
+        <section id="certifications" class="bg-slate-900 rounded-3xl p-8 md:p-10">
+            <h2 class="text-3xl md:text-4xl font-semibold mb-8 flex items-center gap-4"><i class="fa-solid fa-certificate text-amber-400"></i>Certifications</h2>
+            <div class="space-y-5">
+                <div class="flex gap-4"><i class="fa-solid fa-award text-2xl text-amber-400 flex-shrink-0 mt-1"></i><div><p class="font-semibold">Oracle Cloud Infrastructure 2025 Certified Data Science Professional</p><p class="text-sm text-slate-400">Oracle • Sep 2025</p></div></div>
+                <div class="flex gap-4"><i class="fa-solid fa-award text-2xl text-amber-400 flex-shrink-0 mt-1"></i><div><p class="font-semibold">Oracle AI Database@AWS Architect</p><p class="text-sm text-slate-400">Oracle</p></div></div>
+                <div class="flex gap-4"><i class="fa-solid fa-award text-2xl text-amber-400 flex-shrink-0 mt-1"></i><div><p class="font-semibold">IBM Deep Learning with PyTorch, Keras and TensorFlow Professional Certificate</p><p class="text-sm text-slate-400">IBM • Coursera • 2025</p></div></div>
+                <div class="flex gap-4"><i class="fa-solid fa-award text-2xl text-amber-400 flex-shrink-0 mt-1"></i><div><p class="font-semibold">Salesforce Certified AI Associate</p><p class="text-sm text-slate-400">Salesforce • Apr 2025</p></div></div>
+                <div class="flex gap-4"><i class="fa-solid fa-chart-column text-2xl text-slate-400 flex-shrink-0 mt-1"></i><div><p class="font-semibold">Power BI Virtual Internship</p><p class="text-sm text-slate-400">SmartBridge</p></div></div>
+                <div class="flex gap-4"><i class="fa-solid fa-chart-column text-2xl text-slate-400 flex-shrink-0 mt-1"></i><div><p class="font-semibold">PwC Power BI Job Simulation</p><p class="text-sm text-slate-400">Forage</p></div></div>
+                <div class="flex gap-4"><i class="fa-solid fa-code text-2xl text-slate-400 flex-shrink-0 mt-1"></i><div><p class="font-semibold">Coding Workshop</p><p class="text-sm text-slate-400">Bodha</p></div></div>
             </div>
         </section>
     </div>
 
-    <!-- LEADERSHIP -->
-    <section class="max-w-7xl mx-auto px-6 py-20 bg-gradient-to-r from-slate-900 to-slate-950 rounded-3xl mx-6 mb-12">
-        <div class="flex flex-col md:flex-row gap-12 items-center">
-            <div class="md:w-2/5">
-                <h2 class="text-4xl font-semibold">Leadership &amp; Achievements</h2>
-                <p class="text-slate-400 mt-4">Class Representative &amp; Joint Secretary — CSE Department, SVCE</p>
-            </div>
-            <div class="flex-1 text-slate-300 text-lg">
-                Led a cohort of 100+ students across 4 academic years. Organized 5+ technical workshops and cultural events, fostering collaboration and driving department-wide engagement.
-            </div>
-        </div>
-    </section>
-
-    <!-- SIMPLE CONTACT SECTION -->
+    <!-- CONTACT -->
     <section id="contact" class="max-w-7xl mx-auto px-6 py-24 bg-slate-900 rounded-t-3xl">
         <div class="max-w-3xl mx-auto text-center">
-            <h2 class="text-5xl font-semibold tracking-tighter mb-6">Let's build something great together</h2>
-            <p class="text-slate-400 text-xl mb-12">Whether you're hiring, collaborating, or just want to chat about ML — I'm all ears.</p>
-            
-            <div class="bg-slate-800/50 border border-slate-700 rounded-3xl p-10 md:p-12">
-                <div class="grid md:grid-cols-2 gap-8">
+            <h2 class="text-4xl md:text-5xl font-semibold tracking-tighter mb-6">Let's talk</h2>
+            <p class="text-slate-400 text-xl mb-12">Hiring for a Data Science or ML role, or want to dig into one of these projects? Reach out.</p>
+
+            <div class="bg-slate-800/50 border border-slate-700 rounded-3xl p-6 md:p-12">
+                <div class="grid sm:grid-cols-2 gap-6">
                     <a href="mailto:dattasaipavan998@gmail.com" class="group flex flex-col items-center gap-4 p-6 hover:bg-slate-700 rounded-3xl transition-all">
-                        <div class="w-14 h-14 bg-slate-700 group-hover:bg-cyan-400 group-hover:text-slate-950 rounded-2xl flex items-center justify-center text-3xl transition-colors">✉️</div>
-                        <div><p class="font-semibold text-lg">dattasaipavan998@gmail.com</p><p class="text-cyan-400 text-sm">Send me an email</p></div>
+                        <div class="w-14 h-14 bg-slate-700 group-hover:bg-cyan-400 group-hover:text-slate-950 rounded-2xl flex items-center justify-center text-2xl transition-colors"><i class="fa-solid fa-envelope"></i></div>
+                        <div><p class="font-semibold text-lg break-all">dattasaipavan998@gmail.com</p><p class="text-cyan-400 text-sm">Send me an email</p></div>
                     </a>
                     <a href="tel:+918688001987" class="group flex flex-col items-center gap-4 p-6 hover:bg-slate-700 rounded-3xl transition-all">
-                        <div class="w-14 h-14 bg-slate-700 group-hover:bg-cyan-400 group-hover:text-slate-950 rounded-2xl flex items-center justify-center text-3xl transition-colors">📱</div>
+                        <div class="w-14 h-14 bg-slate-700 group-hover:bg-cyan-400 group-hover:text-slate-950 rounded-2xl flex items-center justify-center text-2xl transition-colors"><i class="fa-solid fa-phone"></i></div>
                         <div><p class="font-semibold text-lg">+91 86880 01987</p><p class="text-cyan-400 text-sm">Call or WhatsApp</p></div>
                     </a>
-                    <a href="https://linkedin.com/in/dattasaipavanpuranam" target="_blank" class="group flex flex-col items-center gap-4 p-6 hover:bg-slate-700 rounded-3xl transition-all">
-                        <div class="w-14 h-14 bg-slate-700 group-hover:bg-cyan-400 group-hover:text-slate-950 rounded-2xl flex items-center justify-center text-3xl transition-colors"><i class="fa-brands fa-linkedin"></i></div>
-                        <div><p class="font-semibold text-lg">LinkedIn Profile</p><p class="text-cyan-400 text-sm">Connect with me</p></div>
+                    <a href="https://linkedin.com/in/dattasaipavanpuranam" target="_blank" rel="noopener" class="group flex flex-col items-center gap-4 p-6 hover:bg-slate-700 rounded-3xl transition-all">
+                        <div class="w-14 h-14 bg-slate-700 group-hover:bg-cyan-400 group-hover:text-slate-950 rounded-2xl flex items-center justify-center text-2xl transition-colors"><i class="fa-brands fa-linkedin"></i></div>
+                        <div><p class="font-semibold text-lg">LinkedIn</p><p class="text-cyan-400 text-sm">Connect with me</p></div>
                     </a>
-                    <a href="https://github.com/Dattu-998" target="_blank" class="group flex flex-col items-center gap-4 p-6 hover:bg-slate-700 rounded-3xl transition-all">
-                        <div class="w-14 h-14 bg-slate-700 group-hover:bg-cyan-400 group-hover:text-slate-950 rounded-2xl flex items-center justify-center text-3xl transition-colors"><i class="fa-brands fa-github"></i></div>
-                        <div><p class="font-semibold text-lg">GitHub Profile</p><p class="text-cyan-400 text-sm">See all my projects</p></div>
+                    <a href="https://github.com/Dattu-998" target="_blank" rel="noopener" class="group flex flex-col items-center gap-4 p-6 hover:bg-slate-700 rounded-3xl transition-all">
+                        <div class="w-14 h-14 bg-slate-700 group-hover:bg-cyan-400 group-hover:text-slate-950 rounded-2xl flex items-center justify-center text-2xl transition-colors"><i class="fa-brands fa-github"></i></div>
+                        <div><p class="font-semibold text-lg">GitHub</p><p class="text-cyan-400 text-sm">See all my code</p></div>
                     </a>
                 </div>
             </div>
-            <p class="text-slate-500 text-sm mt-8">I usually reply within 24 hours 😊</p>
         </div>
     </section>
 
     <!-- FOOTER -->
     <footer class="bg-slate-950 py-10 border-t border-slate-800">
-        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center text-slate-400 text-sm">
-            <p>© 2026 Puranam Datta Sai Pavan. All rights reserved.</p>
-            <p class="mt-4 md:mt-0">Built with ❤️ for the AI community • Tirupati, Andhra Pradesh</p>
-            <div class="flex gap-6 mt-4 md:mt-0">
-                <a href="https://linkedin.com/in/dattasaipavanpuranam" target="_blank" class="hover:text-white">LinkedIn</a>
-                <a href="https://github.com/Dattu-998" target="_blank" class="hover:text-white">GitHub</a>
-                <a href="#" onclick="downloadResume()" class="hover:text-white">Resume</a>
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4 text-slate-400 text-sm">
+            <p>© 2026 Puranam Datta Sai Pavan</p>
+            <p>Tirupati, Andhra Pradesh, India</p>
+            <div class="flex gap-6">
+                <a href="https://linkedin.com/in/dattasaipavanpuranam" target="_blank" rel="noopener" class="hover:text-white">LinkedIn</a>
+                <a href="https://github.com/Dattu-998" target="_blank" rel="noopener" class="hover:text-white">GitHub</a>
+                <a href="Puranam_Datta_Sai_Pavan_Resume.pdf" download class="hover:text-white">Resume</a>
             </div>
         </div>
     </footer>
